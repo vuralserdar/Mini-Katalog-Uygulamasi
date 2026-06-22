@@ -43,10 +43,6 @@ lib/
     └── product_image.dart
 ```
 
-## Kurulum
-
-> Proje kaynak kodları hazırdır. Android/iOS platform klasörlerinin kullanılan Flutter sürümüyle üretilmesi için aşağıdaki adım uygulanır.
-
 ### Windows
 
 ```powershell
