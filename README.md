@@ -91,15 +91,6 @@ flutter test
 - Banner: `https://wantapi.com/assets/banner.png`
 - Yerel yedek veri: `assets/data/products.json`
 
-Bu kaynaklar eğitim ve demo amaçlıdır; gerçek ödeme veya e-ticaret altyapısı bulunmaz.
-
-## Teslim için yapılacaklar
-
-1. Projeyi Android Emulator veya fiziksel Android cihazda çalıştırın.
-2. Ana sayfa, ürün detayı, dolu sepet ve boş sepet ekranlarının görüntülerini alın.
-3. Görselleri `screenshots/` klasörüne ekleyin.
-4. Projeyi public bir GitHub repository olarak paylaşın.
-
 ## Proje sürümü
 
 - Proje: `1.0.0+1`
