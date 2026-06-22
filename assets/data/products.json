@@ -1,0 +1,125 @@
+{
+  "status": "success",
+  "data": [
+    {
+      "id": 1,
+      "name": "iPhone 15 Pro",
+      "tagline": "Titanium. So strong. So light. So Pro.",
+      "description": "Aerospace-grade titanium design, A17 Pro chip and a professional 48MP camera system come together in a powerful smartphone experience.",
+      "price": "$999",
+      "currency": "USD",
+      "image": "https://wantapi.com/assets/images/iphone.png",
+      "specs": {"chip": "A17 Pro", "material": "Titanium", "camera": "48MP Main"}
+    },
+    {
+      "id": 2,
+      "name": "iPhone 15",
+      "tagline": "New camera. New design. Newphoria.",
+      "description": "A color-infused glass design, Dynamic Island, 48MP main camera and USB-C connectivity make iPhone 15 a balanced daily device.",
+      "price": "$799",
+      "currency": "USD",
+      "image": "https://wantapi.com/assets/images/iphone_pink.png",
+      "specs": {"chip": "A16 Bionic", "material": "Aluminum", "camera": "48MP Main"}
+    },
+    {
+      "id": 3,
+      "name": "iPhone 15 Plus",
+      "tagline": "Huge screen. Huge battery life.",
+      "description": "A large Super Retina XDR display, all-day battery and A16 Bionic performance provide an immersive mobile experience.",
+      "price": "$899",
+      "currency": "USD",
+      "image": "https://wantapi.com/assets/images/iphone_yellow.png",
+      "specs": {"chip": "A16 Bionic", "display": "6.7 inches", "battery": "All-day"}
+    },
+    {
+      "id": 6,
+      "name": "MacBook Pro 16\"",
+      "tagline": "Mind-blowing. Head-turning.",
+      "description": "Designed for demanding professional workflows with a Liquid Retina XDR display, long battery life and a powerful M3 Max chip.",
+      "price": "$2,499",
+      "currency": "USD",
+      "image": "https://wantapi.com/assets/images/macbook.png",
+      "specs": {"chip": "M3 Max", "display": "Liquid Retina XDR", "battery": "22 hrs"}
+    },
+    {
+      "id": 7,
+      "name": "MacBook Pro 14\"",
+      "tagline": "Pro to the max.",
+      "description": "A compact professional notebook featuring the M3 Pro chip, high quality speakers and a vivid 14.2-inch display.",
+      "price": "$1,599",
+      "currency": "USD",
+      "image": "https://wantapi.com/assets/images/macbook_silver.png",
+      "specs": {"chip": "M3 Pro", "display": "14.2 inches", "ports": "HDMI, SDXC"}
+    },
+    {
+      "id": 8,
+      "name": "MacBook Air 15\"",
+      "tagline": "Impressively big.",
+      "description": "A silent, thin and light laptop with a large Liquid Retina display and efficient M2 performance.",
+      "price": "$1,299",
+      "currency": "USD",
+      "image": "https://wantapi.com/assets/images/macbook_air.png",
+      "specs": {"chip": "M2", "weight": "3.3 lbs", "design": "Fanless"}
+    },
+    {
+      "id": 11,
+      "name": "iPad Pro 12.9\"",
+      "tagline": "Supercharged by M2.",
+      "description": "A creative powerhouse with M2 performance, a Liquid Retina XDR display and advanced Apple Pencil support.",
+      "price": "$1,099",
+      "currency": "USD",
+      "image": "https://wantapi.com/assets/images/ipad.png",
+      "specs": {"chip": "M2", "display": "XDR", "feature": "Pencil hover"}
+    },
+    {
+      "id": 12,
+      "name": "iPad Air",
+      "tagline": "Light. Bright. Full of might.",
+      "description": "A thin and versatile tablet with M1 performance, a 10.9-inch Liquid Retina display and Touch ID.",
+      "price": "$599",
+      "currency": "USD",
+      "image": "https://wantapi.com/assets/images/ipad_air.png",
+      "specs": {"chip": "M1", "display": "10.9 inches", "feature": "5G"}
+    },
+    {
+      "id": 14,
+      "name": "Apple Watch Ultra 2",
+      "tagline": "Next level.",
+      "description": "A rugged titanium smartwatch made for endurance, outdoor activity and precise GPS tracking.",
+      "price": "$799",
+      "currency": "USD",
+      "image": "https://wantapi.com/assets/images/watch.png",
+      "specs": {"case": "Titanium", "display": "3000 nits", "feature": "Precision GPS"}
+    },
+    {
+      "id": 17,
+      "name": "AirPods Pro (2nd Gen)",
+      "tagline": "Adaptive Audio.",
+      "description": "Wireless earbuds with the H2 chip, active noise cancellation, adaptive audio and personalized spatial sound.",
+      "price": "$249",
+      "currency": "USD",
+      "image": "https://wantapi.com/assets/images/airpods.png",
+      "specs": {"chip": "H2", "audio": "Spatial Audio", "case": "USB-C"}
+    },
+    {
+      "id": 19,
+      "name": "HomePod",
+      "tagline": "Profound sound.",
+      "description": "A room-aware smart speaker delivering rich sound, deep bass and seamless integration with compatible devices.",
+      "price": "$299",
+      "currency": "USD",
+      "image": "https://wantapi.com/assets/images/homepod.png",
+      "specs": {"audio": "Computational", "feature": "Smart Hub", "display": "Room sensing"}
+    },
+    {
+      "id": 16,
+      "name": "Apple Vision Pro",
+      "tagline": "Welcome to spatial computing.",
+      "description": "A spatial computer combining high-resolution displays with eye, hand and voice control for immersive apps and media.",
+      "price": "$3,499",
+      "currency": "USD",
+      "image": "https://wantapi.com/assets/images/vision_pro.png",
+      "specs": {"display": "Micro-OLED", "feature": "Eye and hand control", "audio": "Spatial Audio"}
+    }
+  ]
+}
